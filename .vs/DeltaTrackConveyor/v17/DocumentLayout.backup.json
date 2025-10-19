@@ -1,0 +1,254 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PROJECTS\\DeltaTrackConveyor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0304C6E9-5B46-41D0-BA42-5E7B4562F2D9}|DeltaTrackConveyor\\DeltaTrackConveyor.csproj|d:\\projects\\deltatrackconveyor\\deltatrackconveyor\\controllerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0304C6E9-5B46-41D0-BA42-5E7B4562F2D9}|DeltaTrackConveyor\\DeltaTrackConveyor.csproj|solutionrelative:deltatrackconveyor\\controllerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0304C6E9-5B46-41D0-BA42-5E7B4562F2D9}|DeltaTrackConveyor\\DeltaTrackConveyor.csproj|d:\\projects\\deltatrackconveyor\\deltatrackconveyor\\controllerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0304C6E9-5B46-41D0-BA42-5E7B4562F2D9}|DeltaTrackConveyor\\DeltaTrackConveyor.csproj|solutionrelative:deltatrackconveyor\\controllerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53DDE1A0-5B8C-4EED-9C66-66925FB108CD}|DeltaX\\DeltaX.csproj|d:\\projects\\deltatrackconveyor\\deltax\\robot\\deltax2robot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53DDE1A0-5B8C-4EED-9C66-66925FB108CD}|DeltaX\\DeltaX.csproj|solutionrelative:deltax\\robot\\deltax2robot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53DDE1A0-5B8C-4EED-9C66-66925FB108CD}|DeltaX\\DeltaX.csproj|d:\\projects\\deltatrackconveyor\\deltax\\conveyor\\xconveyor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53DDE1A0-5B8C-4EED-9C66-66925FB108CD}|DeltaX\\DeltaX.csproj|solutionrelative:deltax\\conveyor\\xconveyor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53DDE1A0-5B8C-4EED-9C66-66925FB108CD}|DeltaX\\DeltaX.csproj|d:\\projects\\deltatrackconveyor\\deltax\\conveyor\\iconveyor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53DDE1A0-5B8C-4EED-9C66-66925FB108CD}|DeltaX\\DeltaX.csproj|solutionrelative:deltax\\conveyor\\iconveyor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53DDE1A0-5B8C-4EED-9C66-66925FB108CD}|DeltaX\\DeltaX.csproj|d:\\projects\\deltatrackconveyor\\deltax\\robot\\ideltarobot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53DDE1A0-5B8C-4EED-9C66-66925FB108CD}|DeltaX\\DeltaX.csproj|solutionrelative:deltax\\robot\\ideltarobot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0304C6E9-5B46-41D0-BA42-5E7B4562F2D9}|DeltaTrackConveyor\\DeltaTrackConveyor.csproj|d:\\projects\\deltatrackconveyor\\deltatrackconveyor\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0304C6E9-5B46-41D0-BA42-5E7B4562F2D9}|DeltaTrackConveyor\\DeltaTrackConveyor.csproj|solutionrelative:deltatrackconveyor\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0304C6E9-5B46-41D0-BA42-5E7B4562F2D9}|DeltaTrackConveyor\\DeltaTrackConveyor.csproj|d:\\projects\\deltatrackconveyor\\deltatrackconveyor\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0304C6E9-5B46-41D0-BA42-5E7B4562F2D9}|DeltaTrackConveyor\\DeltaTrackConveyor.csproj|solutionrelative:deltatrackconveyor\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53DDE1A0-5B8C-4EED-9C66-66925FB108CD}|DeltaX\\DeltaX.csproj|d:\\projects\\deltatrackconveyor\\deltax\\robot\\robotposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53DDE1A0-5B8C-4EED-9C66-66925FB108CD}|DeltaX\\DeltaX.csproj|solutionrelative:deltax\\robot\\robotposition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53DDE1A0-5B8C-4EED-9C66-66925FB108CD}|DeltaX\\DeltaX.csproj|d:\\projects\\deltatrackconveyor\\deltax\\conveyor\\conveyormode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53DDE1A0-5B8C-4EED-9C66-66925FB108CD}|DeltaX\\DeltaX.csproj|solutionrelative:deltax\\conveyor\\conveyormode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53DDE1A0-5B8C-4EED-9C66-66925FB108CD}|DeltaX\\DeltaX.csproj|d:\\projects\\deltatrackconveyor\\deltax\\encoder\\conveyorencodervirtual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53DDE1A0-5B8C-4EED-9C66-66925FB108CD}|DeltaX\\DeltaX.csproj|solutionrelative:deltax\\encoder\\conveyorencodervirtual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53DDE1A0-5B8C-4EED-9C66-66925FB108CD}|DeltaX\\DeltaX.csproj|d:\\projects\\deltatrackconveyor\\deltax\\encoder\\iconveyorencoder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53DDE1A0-5B8C-4EED-9C66-66925FB108CD}|DeltaX\\DeltaX.csproj|solutionrelative:deltax\\encoder\\iconveyorencoder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0304C6E9-5B46-41D0-BA42-5E7B4562F2D9}|DeltaTrackConveyor\\DeltaTrackConveyor.csproj|d:\\projects\\deltatrackconveyor\\deltatrackconveyor\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0304C6E9-5B46-41D0-BA42-5E7B4562F2D9}|DeltaTrackConveyor\\DeltaTrackConveyor.csproj|solutionrelative:deltatrackconveyor\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0304C6E9-5B46-41D0-BA42-5E7B4562F2D9}|DeltaTrackConveyor\\DeltaTrackConveyor.csproj|d:\\projects\\deltatrackconveyor\\deltatrackconveyor\\resources\\style.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{0304C6E9-5B46-41D0-BA42-5E7B4562F2D9}|DeltaTrackConveyor\\DeltaTrackConveyor.csproj|solutionrelative:deltatrackconveyor\\resources\\style.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaTrackConveyor\\App.xaml",
+              "RelativeDocumentMoniker": "DeltaTrackConveyor\\App.xaml",
+              "ToolTip": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaTrackConveyor\\App.xaml",
+              "RelativeToolTip": "DeltaTrackConveyor\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-18T13:31:10.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ControllerWindow.xaml.cs",
+              "DocumentMoniker": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaTrackConveyor\\ControllerWindow.xaml.cs",
+              "RelativeDocumentMoniker": "DeltaTrackConveyor\\ControllerWindow.xaml.cs",
+              "ToolTip": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaTrackConveyor\\ControllerWindow.xaml.cs",
+              "RelativeToolTip": "DeltaTrackConveyor\\ControllerWindow.xaml.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwCYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:29:01.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ControllerWindow.xaml",
+              "DocumentMoniker": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaTrackConveyor\\ControllerWindow.xaml",
+              "RelativeDocumentMoniker": "DeltaTrackConveyor\\ControllerWindow.xaml",
+              "ToolTip": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaTrackConveyor\\ControllerWindow.xaml",
+              "RelativeToolTip": "DeltaTrackConveyor\\ControllerWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-18T13:28:23.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeltaX2Robot.cs",
+              "DocumentMoniker": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaX\\Robot\\DeltaX2Robot.cs",
+              "RelativeDocumentMoniker": "DeltaX\\Robot\\DeltaX2Robot.cs",
+              "ToolTip": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaX\\Robot\\DeltaX2Robot.cs",
+              "RelativeToolTip": "DeltaX\\Robot\\DeltaX2Robot.cs",
+              "ViewState": "AgIAAMYAAAAAAAAAAAAqwNcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:15:44.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IDeltaRobot.cs",
+              "DocumentMoniker": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaX\\Robot\\IDeltaRobot.cs",
+              "RelativeDocumentMoniker": "DeltaX\\Robot\\IDeltaRobot.cs",
+              "ToolTip": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaX\\Robot\\IDeltaRobot.cs",
+              "RelativeToolTip": "DeltaX\\Robot\\IDeltaRobot.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAQwGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:15:19.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RobotPosition.cs",
+              "DocumentMoniker": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaX\\Robot\\RobotPosition.cs",
+              "RelativeDocumentMoniker": "DeltaX\\Robot\\RobotPosition.cs",
+              "ToolTip": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaX\\Robot\\RobotPosition.cs",
+              "RelativeToolTip": "DeltaX\\Robot\\RobotPosition.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:14:18.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "XConveyor.cs",
+              "DocumentMoniker": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaX\\Conveyor\\XConveyor.cs",
+              "RelativeDocumentMoniker": "DeltaX\\Conveyor\\XConveyor.cs",
+              "ToolTip": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaX\\Conveyor\\XConveyor.cs",
+              "RelativeToolTip": "DeltaX\\Conveyor\\XConveyor.cs",
+              "ViewState": "AgIAAAYBAAAAAAAAAAAqwCMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T12:09:30.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ConveyorEncoderVirtual.cs",
+              "DocumentMoniker": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaX\\Encoder\\ConveyorEncoderVirtual.cs",
+              "RelativeDocumentMoniker": "DeltaX\\Encoder\\ConveyorEncoderVirtual.cs",
+              "ToolTip": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaX\\Encoder\\ConveyorEncoderVirtual.cs",
+              "RelativeToolTip": "DeltaX\\Encoder\\ConveyorEncoderVirtual.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T12:06:48.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IConveyor.cs",
+              "DocumentMoniker": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaX\\Conveyor\\IConveyor.cs",
+              "RelativeDocumentMoniker": "DeltaX\\Conveyor\\IConveyor.cs",
+              "ToolTip": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaX\\Conveyor\\IConveyor.cs",
+              "RelativeToolTip": "DeltaX\\Conveyor\\IConveyor.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAIwF0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T12:07:43.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IConveyorEncoder.cs",
+              "DocumentMoniker": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaX\\Encoder\\IConveyorEncoder.cs",
+              "RelativeDocumentMoniker": "DeltaX\\Encoder\\IConveyorEncoder.cs",
+              "ToolTip": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaX\\Encoder\\IConveyorEncoder.cs",
+              "RelativeToolTip": "DeltaX\\Encoder\\IConveyorEncoder.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA9wDwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T12:06:37.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaTrackConveyor\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "DeltaTrackConveyor\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaTrackConveyor\\MainWindow.xaml.cs",
+              "RelativeToolTip": "DeltaTrackConveyor\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T05:47:46.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ConveyorMode.cs",
+              "DocumentMoniker": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaX\\Conveyor\\ConveyorMode.cs",
+              "RelativeDocumentMoniker": "DeltaX\\Conveyor\\ConveyorMode.cs",
+              "ToolTip": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaX\\Conveyor\\ConveyorMode.cs",
+              "RelativeToolTip": "DeltaX\\Conveyor\\ConveyorMode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T12:08:03.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Style.xaml",
+              "DocumentMoniker": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaTrackConveyor\\Resources\\Style.xaml",
+              "RelativeDocumentMoniker": "DeltaTrackConveyor\\Resources\\Style.xaml",
+              "ToolTip": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaTrackConveyor\\Resources\\Style.xaml",
+              "RelativeToolTip": "DeltaTrackConveyor\\Resources\\Style.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-18T05:48:17.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaTrackConveyor\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "DeltaTrackConveyor\\MainWindow.xaml",
+              "ToolTip": "D:\\PROJECTS\\DeltaTrackConveyor\\DeltaTrackConveyor\\MainWindow.xaml",
+              "RelativeToolTip": "DeltaTrackConveyor\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-18T05:47:47.707Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

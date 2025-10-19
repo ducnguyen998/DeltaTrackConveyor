@@ -1,0 +1,6 @@
+D:\PROJECTS\DeltaTrackConveyor\DeltaX\bin\Debug\DeltaX.dll
+D:\PROJECTS\DeltaTrackConveyor\DeltaX\bin\Debug\DeltaX.pdb
+D:\PROJECTS\DeltaTrackConveyor\DeltaX\obj\Debug\DeltaX.csproj.AssemblyReference.cache
+D:\PROJECTS\DeltaTrackConveyor\DeltaX\obj\Debug\DeltaX.csproj.CoreCompileInputs.cache
+D:\PROJECTS\DeltaTrackConveyor\DeltaX\obj\Debug\DeltaX.dll
+D:\PROJECTS\DeltaTrackConveyor\DeltaX\obj\Debug\DeltaX.pdb
