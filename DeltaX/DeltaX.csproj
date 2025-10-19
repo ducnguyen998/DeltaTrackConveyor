@@ -46,6 +46,7 @@
     <Compile Include="Conveyor\XConveyor.cs" />
     <Compile Include="Encoder\ConveyorEncoderVirtual.cs" />
     <Compile Include="Encoder\IConveyorEncoder.cs" />
+    <Compile Include="Helper\MovementTimeCalculator.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Robot\DeltaX2Robot.cs" />
     <Compile Include="Robot\IDeltaRobot.cs" />
